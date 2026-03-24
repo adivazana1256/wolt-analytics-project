@@ -1,0 +1,6 @@
+order_id,city,delay_minutes,order_status
+1,Tel Aviv,10,Delivered
+2,Tel Aviv,40,Delivered
+3,Haifa,50,Delivered
+4,Jerusalem,25,Delivered
+5,Tel Aviv,80,Cancelled
